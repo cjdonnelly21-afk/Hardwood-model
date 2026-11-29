@@ -689,3 +689,5 @@ game_id,made_at,market,label,side,line,price,book,p,ev,result,units
 401911348,2026-11-29T14:09Z,total,Under 154.5,under,154.5,-103,LowVig.ag,0.5438,0.0718,,
 401925830,2026-11-29T18:22Z,spread,North Texas +0,home,0.0,-110,BetUS,0.5619,0.0726,,
 401925881,2026-11-29T18:22Z,spread,Montana St. -4.5,away,-4.5,-106,LowVig.ag,0.537,0.0436,,
+401919737,2026-11-29T22:49Z,total,Over 132.5,over,132.5,-108,LowVig.ag,0.5505,0.0602,,
+401921735,2026-11-29T22:49Z,total,Over 140.5,over,140.5,-112,FanDuel,0.569,0.0771,,
