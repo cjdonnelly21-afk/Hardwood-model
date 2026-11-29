@@ -682,3 +682,8 @@ game_id,made_at,market,label,side,line,price,book,p,ev,result,units
 401919043,2026-11-28T22:45Z,total,Under 171.5,under,171.5,102,LowVig.ag,0.539,0.0888,,
 401928390,2026-11-28T22:45Z,total,Over 151,over,151.0,-108,LowVig.ag,0.5444,0.0485,,
 401916320,2026-11-28T22:45Z,total,Under 163,under,163.0,-108,LowVig.ag,0.5584,0.0754,,
+401923306,2026-11-29T14:09Z,total,Under 137.5,under,137.5,-105,FanDuel,0.5454,0.0648,,
+401920776,2026-11-29T14:09Z,total,Over 127.5,over,127.5,-108,LowVig.ag,0.5625,0.0834,,
+401924898,2026-11-29T14:09Z,spread,Utah St. -1,away,-1.0,-110,Bovada,0.56,0.0691,,
+401929368,2026-11-29T14:09Z,total,Over 151.5,over,151.5,-109,DraftKings,0.547,0.0489,,
+401911348,2026-11-29T14:09Z,total,Under 154.5,under,154.5,-103,LowVig.ag,0.5438,0.0718,,
