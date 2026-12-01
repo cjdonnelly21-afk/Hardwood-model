@@ -704,3 +704,6 @@ game_id,made_at,market,label,side,line,price,book,p,ev,result,units
 401911339,2026-11-30T23:13Z,total,Under 163.5,under,163.5,-110,Bovada,0.5697,0.0875,,
 401911339,2026-11-30T23:13Z,spread,Denver +1.5,away,1.5,100,Bovada,0.5349,0.0697,,
 401917555,2026-12-01T14:35Z,total,Over 141.5,over,141.5,102,BetRivers,0.5421,0.0951,,
+401925689,2026-12-01T15:17Z,total,Under 152.5,under,152.5,-114,BetRivers,0.5677,0.0658,,
+401929177,2026-12-01T15:17Z,total,Under 153.5,under,153.5,-115,BetRivers,0.582,0.0881,,
+401917555,2026-12-01T15:17Z,spread,San Diego -5,home,-5.0,-106,LowVig.ag,0.5461,0.0613,,
