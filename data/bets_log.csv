@@ -715,3 +715,7 @@ game_id,made_at,market,label,side,line,price,book,p,ev,result,units
 401918058,2026-12-01T23:45Z,spread,California +1.5,away,1.5,-110,FanDuel,0.574,0.0959,,
 401906763,2026-12-01T23:45Z,total,Under 171.5,under,171.5,-110,DraftKings,0.5692,0.0867,,
 401921066,2026-12-01T23:45Z,spread,UNLV -1.5,away,-1.5,109,DraftKings,0.5023,0.0498,,
+401920359,2026-12-02T15:21Z,spread,New Hampshire +5.5,home,5.5,-101,LowVig.ag,0.5443,0.0832,,
+401911037,2026-12-02T15:21Z,total,Over 134,over,134.0,-105,LowVig.ag,0.559,0.0913,,
+401919202,2026-12-02T15:21Z,total,Over 147.5,over,147.5,-110,BetUS,0.5589,0.067,,
+401917985,2026-12-02T15:21Z,total,Under 162.5,under,162.5,-110,DraftKings,0.5679,0.0841,,
