@@ -731,3 +731,5 @@ game_id,made_at,market,label,side,line,price,book,p,ev,result,units
 401917375,2026-12-02T23:56Z,total,Over 145.5,over,145.5,-109,BetRivers,0.5419,0.0391,,
 401913416,2026-12-02T23:56Z,total,Under 155.5,under,155.5,-103,LowVig.ag,0.5313,0.0472,,
 401911281,2026-12-03T15:33Z,total,Under 147.5,under,147.5,-105,FanDuel,0.5281,0.031,,
+401920203,2026-12-03T16:49Z,total,Over 137.5,over,137.5,-110,FanDuel,0.5461,0.0426,,
+401917376,2026-12-03T16:49Z,spread,UC Irvine -10,home,-10.0,-104,LowVig.ag,0.5352,0.0499,,
