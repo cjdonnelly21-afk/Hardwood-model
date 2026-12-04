@@ -740,3 +740,6 @@ game_id,made_at,market,label,side,line,price,book,p,ev,result,units
 401924797,2026-12-03T19:26Z,spread,Marist -3,home,-3.0,-106,LowVig.ag,0.5347,0.039,,
 401921193,2026-12-03T19:26Z,total,Over 132.5,over,132.5,-115,FanDuel,0.5582,0.0436,,
 401922225,2026-12-03T23:47Z,spread,North Florida -1.5,home,-1.5,107,DraftKings,0.5091,0.0539,,
+401911708,2026-12-04T14:24Z,spread,Grambling St. +7.5,away,7.5,-107,BetRivers,0.5447,0.0538,,
+401909801,2026-12-04T14:24Z,spread,Seton Hall -8,home,-8.0,-103,LowVig.ag,0.5295,0.0436,,
+401909497,2026-12-04T14:24Z,total,Under 156.5,under,156.5,-105,Bovada,0.5344,0.0433,,
