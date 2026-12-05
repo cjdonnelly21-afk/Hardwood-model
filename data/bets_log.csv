@@ -755,3 +755,6 @@ game_id,made_at,market,label,side,line,price,book,p,ev,result,units
 401921160,2026-12-05T03:34Z,spread,North Carolina A&T -3.5,away,-3.5,-115,BetRivers,0.5758,0.0764,,
 401921089,2026-12-05T03:34Z,spread,Delaware St. +4.5,home,4.5,-110,BetRivers,0.5636,0.076,,
 401911244,2026-12-05T03:34Z,total,Over 140.5,over,140.5,100,BetRivers,0.5431,0.0862,,
+401919208,2026-12-05T16:45Z,total,Over 142.5,over,142.5,-109,BetRivers,0.5616,0.0769,,
+401911043,2026-12-05T16:45Z,spread,Central Michigan +3.5,home,3.5,-106,LowVig.ag,0.5567,0.0819,,
+401924956,2026-12-05T16:45Z,spread,McNeese St. -8.5,home,-8.5,-115,FanDuel,0.5814,0.0869,,
