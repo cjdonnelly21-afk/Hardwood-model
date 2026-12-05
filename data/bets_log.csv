@@ -752,3 +752,6 @@ game_id,made_at,market,label,side,line,price,book,p,ev,result,units
 401911824,2026-12-05T00:09Z,total,Under 171.5,under,171.5,-103,LowVig.ag,0.5538,0.0915,,
 401911350,2026-12-05T00:09Z,spread,Santa Clara +7.5,away,7.5,-101,LowVig.ag,0.5345,0.0637,,
 401926138,2026-12-05T00:09Z,total,Under 153.5,under,153.5,-110,FanDuel,0.5554,0.0603,,
+401921160,2026-12-05T03:34Z,spread,North Carolina A&T -3.5,away,-3.5,-115,BetRivers,0.5758,0.0764,,
+401921089,2026-12-05T03:34Z,spread,Delaware St. +4.5,home,4.5,-110,BetRivers,0.5636,0.076,,
+401911244,2026-12-05T03:34Z,total,Over 140.5,over,140.5,100,BetRivers,0.5431,0.0862,,
