@@ -771,3 +771,7 @@ game_id,made_at,market,label,side,line,price,book,p,ev,result,units
 401920812,2026-12-05T21:15Z,total,Under 168,under,168.0,100,LowVig.ag,0.5357,0.0714,,
 401920800,2026-12-05T21:15Z,total,Under 151.5,under,151.5,106,LowVig.ag,0.514,0.0588,,
 401909791,2026-12-05T21:15Z,spread,Kansas -6,away,-6.0,-101,LowVig.ag,0.5248,0.0444,,
+401917559,2026-12-05T23:28Z,spread,Florida Gulf Coast +9.5,away,9.5,-110,DraftKings,0.549,0.0481,,
+401911350,2026-12-05T23:28Z,total,Under 166,under,166.0,-105,Bovada,0.5445,0.063,,
+401917384,2026-12-05T23:28Z,spread,UC Irvine -7,home,-7.0,-104,LowVig.ag,0.5459,0.0709,,
+401919009,2026-12-05T23:28Z,spread,Tulane -5,home,-5.0,-106,LowVig.ag,0.551,0.0709,,
