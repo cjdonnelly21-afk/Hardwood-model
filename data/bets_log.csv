@@ -775,3 +775,7 @@ game_id,made_at,market,label,side,line,price,book,p,ev,result,units
 401911350,2026-12-05T23:28Z,total,Under 166,under,166.0,-105,Bovada,0.5445,0.063,,
 401917384,2026-12-05T23:28Z,spread,UC Irvine -7,home,-7.0,-104,LowVig.ag,0.5459,0.0709,,
 401919009,2026-12-05T23:28Z,spread,Tulane -5,home,-5.0,-106,LowVig.ag,0.551,0.0709,,
+401921881,2026-12-06T03:10Z,spread,Ohio St. -7,home,-7.0,-111,LowVig.ag,0.5439,0.0338,,
+401925776,2026-12-06T03:10Z,spread,Davidson -1.5,away,-1.5,102,BetRivers,0.5203,0.0511,,
+401924846,2026-12-06T03:10Z,total,Over 138.5,over,138.5,-113,BetRivers,0.5544,0.0451,,
+401918059,2026-12-06T03:10Z,spread,California +10,home,10.0,-106,LowVig.ag,0.5333,0.0364,,
