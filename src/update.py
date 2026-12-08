@@ -165,6 +165,22 @@ def sigma_to_prob(x):
     return norm.cdf(x)
 
 
+def _basis(x):
+    x = np.clip(np.asarray(x, float), -35, 35)
+    return np.column_stack([np.ones(len(x)), x] + [np.maximum(0, x - k) for k in (-15, -7, 0, 7, 15)])
+
+
+def margin_v2(log: pd.DataFrame, x) -> np.ndarray:
+    """Shadow model: our margin re-scaled by favorite size (piecewise-linear, ridge) from graded games.  Logged only, never used for picks.
+    Dec 2026 time-split test: MAE 9.80 -> 9.76, so the gain is small and unproven; this column exists to find out."""
+    g = log.dropna(subset=["hpts", "apts", "pred_margin"])
+    if len(g) < 300:
+        return np.asarray(x, float)
+    B = _basis(g["pred_margin"]); y = (g["hpts"] - g["apts"]).to_numpy()
+    c = np.linalg.solve(B.T @ B + 5 * np.eye(B.shape[1]), B.T @ y)
+    return _basis(x) @ c
+
+
 def update_log(pred: pd.DataFrame, finished: list, today: dt.date) -> pd.DataFrame:
     path = ROOT / "data" / "predictions_log.csv"
     log = pd.read_csv(path) if path.exists() else pd.DataFrame(
@@ -184,6 +200,14 @@ def update_log(pred: pd.DataFrame, finished: list, today: dt.date) -> pd.DataFra
         m = log["game_id"] == str(g["game_id"])
         if m.any():
             log.loc[m, ["hpts", "apts"]] = [g["hpts"], g["apts"]]
+    if "pred_margin_v2" not in log.columns:
+        log["pred_margin_v2"] = np.nan
+    try:
+        open_ = log["hpts"].isna()                       # only ungraded rows get a (re)computed shadow value; graded ones keep what was logged
+        if open_.any():
+            log.loc[open_, "pred_margin_v2"] = np.round(margin_v2(log[~open_], log.loc[open_, "pred_margin"].to_numpy()), 2)
+    except Exception:
+        pass
     log.to_csv(path, index=False)
     return log
 
