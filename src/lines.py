@@ -212,7 +212,7 @@ def shop_view(g: dict, ln: dict, model: dict):
     r, cands = evaluate(g, ln, model["sigma"], model["total_sigma"], w=0.0, total_bias=0.0, return_all=True)
     out = []
     for mk in ("spread", "total"):
-        pool = [c for c in cands if c["market"] == mk and c["price"] >= MAX_JUICE and SHOP_MIN_EV <= c["ev"] <= SHOP_MAX_EV]
+        pool = [c for c in cands if c["market"] == mk and c["price"] >= MAX_JUICE and not (mk == "spread" and abs(c["line"]) > MAX_SPREAD) and SHOP_MIN_EV <= c["ev"] <= SHOP_MAX_EV]
         if not pool:
             continue
         c = max(pool, key=lambda x: x["ev"])
