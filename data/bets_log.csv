@@ -793,3 +793,5 @@ game_id,made_at,market,label,side,line,price,book,p,ev,result,units
 401928815,2026-12-08T02:56Z,total,Over 151.5,over,151.5,-108,LowVig.ag,0.5428,0.0454,,
 401922034,2026-12-08T02:56Z,spread,Montana -4.5,home,-4.5,112,BetRivers,0.5039,0.0682,,
 401911475,2026-12-08T02:56Z,total,Over 146,over,146.0,-103,LowVig.ag,0.5311,0.0466,,
+401924707,2026-12-08T05:46Z,spread,Columbia -4.5,home,-4.5,-106,LowVig.ag,0.5483,0.0656,,
+401922265,2026-12-08T05:46Z,spread,Idaho +1,home,1.0,-115,Bovada,0.5878,0.0989,,
