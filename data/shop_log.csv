@@ -2,3 +2,4 @@ game_id,made_at,market,label,side,line,price,book,p,ev,result,units,cons,close,n
 401925815,2026-12-08T17:55Z,spread,La Salle +1.5,away,1.5,-110,BetMGM,0.553,0.0557,,,-0.0,-0.0,9
 401909509,2026-12-08T17:55Z,spread,DePaul -30,home,-30.0,-101,LowVig.ag,0.5177,0.0303,,,30.5,30.5,7
 401926108,2026-12-08T17:55Z,spread,East Tennessee St. -6.5,home,-6.5,105,BetRivers,0.5,0.025,,,6.5,6.5,7
+401911351,2026-12-08T17:57Z,total,Under 146,under,146.0,-101,LowVig.ag,0.5117,0.0183,,,145.5,145.5,7
