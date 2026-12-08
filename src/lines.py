@@ -235,17 +235,22 @@ def attach_lines(games_out: list, events: list, idmap: dict, model: dict, status
 
 def mark_takes(games_out: list, cap: int = MAX_DAILY):
     """Concentrate: per Eastern-time day keep only the `cap` best-EV bets as plays (b["take"] = True), the rest False.
-    Bets already logged count first, so a later pull cannot add more plays to a day that is already full."""
+    Bets already logged count first, and bets on games that have already started or finished use up slots too, so a
+    later pull cannot add more plays to a day that is already full. Pass the full slate, not just the upcoming games."""
     logged = set()
     if BETS_LOG.exists():
         lg = pd.read_csv(BETS_LOG, dtype={"game_id": str})
         logged = set(zip(lg["game_id"], lg["market"]))
-    days = {}
+    now = pd.Timestamp.now(tz="UTC")
+    days, used = {}, {}
     for g in games_out:
         m = g.get("market")
-        if not m or g.get("done") or m.get("stale_at"):
-            continue
         day = pd.Timestamp(g["start"]).tz_convert("America/New_York").strftime("%Y-%m-%d")
+        if g.get("done") or pd.Timestamp(g["start"]) <= now:       # already under way: its logged bets use up slots
+            used[day] = used.get(day, 0) + sum(1 for k in logged if k[0] == str(g["game_id"]))
+            continue
+        if not m or m.get("stale_at"):
+            continue
         for b in m["bets"]:
             if b["ev"] >= MIN_EV:
                 days.setdefault(day, []).append((((str(g["game_id"]), b["market"]) not in logged), -b["ev"], b))
@@ -253,8 +258,9 @@ def mark_takes(games_out: list, cap: int = MAX_DAILY):
                 b["take"] = False
     for day, items in days.items():
         items.sort(key=lambda t: (t[0], t[1]))            # already-logged first, then best EV
+        room = max(0, cap - used.get(day, 0))
         for i, (_, _, b) in enumerate(items):
-            b["take"] = i < cap
+            b["take"] = i < room
 
 
 # ------------------------------------------------------------------ track record

@@ -48,7 +48,7 @@ def main():
         m = g.get("market")
         if m and id(m) in before and not m.get("stale_at"):
             m["stale_at"] = prev_at
-    mark_takes(upcoming)
+    mark_takes(games)
     log_bets(upcoming, now_s)
     status["lines_at"] = now_s
     (SITE / "games.json").write_text(json.dumps(games))
