@@ -22,6 +22,7 @@ import requests
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_games  # noqa: E402
 from names import load_map  # noqa: E402
+import shop  # noqa: E402
 from lines import attach_lines, fetch_odds, grade_bets, log_bets, mark_takes, roi_summary  # noqa: E402
 from build_games import load_games  # noqa: E402
 from ratings import Params, run_all  # noqa: E402
@@ -323,6 +324,10 @@ def main():
         bet_log = grade_bets(bet_log, {str(f["game_id"]): (f["home"], f["away"], f["hpts"], f["apts"]) for f in finished})
         bet_log.to_csv(ROOT / "data" / "bets_log.csv", index=False)
         bet_roi = roi_summary(bet_log)
+        try:                                           # grade the line-shop log with the same finished games; the live list stays as the cloud job left it
+            shop.build(games_out, now_s, finals={str(f["game_id"]): (f["home"], f["away"], f["hpts"], f["apts"]) for f in finished}, refresh=False)
+        except Exception as ex:
+            status["warnings"].append(f"Line shop grading skipped: {type(ex).__name__}")
     except Exception as ex:
         status["warnings"].append(f"Betting lines/EV step failed today ({type(ex).__name__}: {ex}); predictions are unaffected.")
     (SITE / "teams.json").write_text(json.dumps({"season": season, "mu": fin["mu"], "mu_p": fin["mu_p"], "hca": fin["h"], "teams": teams}))

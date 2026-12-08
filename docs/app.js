@@ -228,6 +228,25 @@ function renderTracker() {
       `<tr><td>${esc(q.label)}</td><td>${esc(q.market)}</td><td class="num">${price(q.price)}</td><td class="num">${pct(q.ev)}</td><td>${q.result === "W" ? "✅ Win" : q.result === "L" ? "❌ Loss" : q.result === "P" ? "Push" : "Pending"}</td><td class="num">${q.units == null ? "–" : sg(q.units)}</td></tr>`).join("")}</tbody></table></div></details>`).join("");
 }
 
+function renderShop() {
+  const d = S.shop || {}, sm = d.summary || {}, sg = x => (x > 0 ? "+" : "") + x.toFixed(2);
+  const rec = sm.n ? `${sm.w}-${sm.l}${sm.n - sm.w - sm.l ? "-" + (sm.n - sm.w - sm.l) : ""}` : "–";
+  $("#sstats").innerHTML = [[rec, "record on graded shop bets"], [sm.n ? sg(sm.units) + "u" : "–", "profit (1 unit each)"],
+    [sm.clv_avg != null ? (sm.clv_avg > 0 ? "+" : "") + sm.clv_avg.toFixed(2) + " pts" : "–", "avg closing line value"],
+    [sm.clv_beat != null ? Math.round(sm.clv_beat * 100) + "%" : "–", `beat the close (${sm.clv_n || 0} bets)`]].map(([x, y]) => `<div><b>${x}</b><span>${y}</span></div>`).join("");
+  const bets = (d.bets || []).filter(b => new Date(b.start).getTime() > Date.now());
+  $("#slist").innerHTML = bets.length ? bets.map(b => {
+    const when = new Date(b.start).toLocaleString(undefined, { weekday: "short", hour: "numeric", minute: "2-digit" });
+    const mk = b.market === "spread" ? "Spread" : "Total";
+    return `<div class="pick bet"><b>${esc(b.label)}</b> ${price(b.price)} @ ${esc(b.book)} <span class="proj">${pct(b.ev)} EV${b.logged ? " · logged" : ""}</span>
+      <div class="mkts">${esc(b.away)} @ ${esc(b.home)} · ${when} · ${mk} consensus ${b.market === "spread" ? (b.cons_line > 0 ? "+" : "") + fmt(b.cons_line) : fmt(b.cons_line)} across ${b.n_books} books</div>
+      <div class="mkts">${b.ladder.map(r => `${esc(r.book)} ${r.line > 0 && b.market === "spread" ? "+" : ""}${r.line} (${price(r.price)})`).join(" · ")}</div></div>`;
+  }).join("") : '<p class="empty">No book is off the market enough to call a shop right now. That is normal; most slates have only a few.</p>';
+  const days = d.daily || [];
+  $("#sdays").innerHTML = days.length ? days.slice().reverse().map(x => `<details class="tday"><summary><b>${x.day}</b> · ${x.w}-${x.l}${x.pending ? ` · ${x.pending} pending` : ""} · <b>${sg(x.units)}u</b> · total ${sg(x.cum)}u</summary>
+    <div class="tablewrap"><table><tbody>${x.picks.map(q => `<tr><td>${esc(q.label)}</td><td class="num">${price(q.price)}</td><td>${q.result === "W" ? "✅" : q.result === "L" ? "❌" : q.result === "P" ? "Push" : "Pending"}</td></tr>`).join("")}</tbody></table></div></details>`).join("") : '<p class="empty">No shop bets logged yet.</p>';
+}
+
 function drawCalibration(live) {
   const box = $("#cal");
   const pts = (live || []).filter(p => p.n >= 20);
@@ -251,6 +270,7 @@ async function load() {
   const get = async f => { const r = await fetch(`data/${f}?v=${Date.now()}`); if (!r.ok) throw new Error(f); return r.json(); };
   try {
     const [teams, games, model, acc, status] = await Promise.all(["teams.json", "games.json", "model.json", "accuracy.json", "status.json"].map(get));
+    try { S.shop = await get("shop.json"); } catch (e) { S.shop = {}; }
     S.teams = teams.teams; S.meta = teams; S.games = games; S.model = model; S.acc = acc; S.status = status;
     S.byName = Object.fromEntries(S.teams.map(t => [t.team, t]));
   } catch (e) {
@@ -269,7 +289,7 @@ async function load() {
   const confs = [...new Set(S.teams.map(t => t.conf))].sort();
   $("#rconf").innerHTML = `<option value="">All</option>` + confs.map(c => `<option>${esc(c)}</option>`).join("");
   $("#tlist").innerHTML = S.teams.map(t => `<option value="${esc(t.team)}">`).join("");
-  renderDays(); renderGames(); renderRankings(); renderModel(); renderTracker(); renderTop();
+  renderDays(); renderGames(); renderRankings(); renderModel(); renderTracker(); renderTop(); renderShop();
   if (hasLines) evKey($("#evkey"), S.games.filter(g => !g.done), { min: "5% EV", why: "College lines for small schools are soft and the model has no injury data, so edges under 5% are mostly noise, while 10%+ usually means the gap needs checking." });
 }
 

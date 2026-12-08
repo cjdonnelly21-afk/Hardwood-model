@@ -19,6 +19,7 @@
   <nav role="tablist" aria-label="Sections">
     <button role="tab" aria-selected="true" data-tab="today">Today</button>
     <button role="tab" aria-selected="false" data-tab="top">Top games</button>
+    <button role="tab" aria-selected="false" data-tab="shop">Line shop</button>
     <button role="tab" aria-selected="false" data-tab="rankings">Rankings</button>
     <button role="tab" aria-selected="false" data-tab="matchup">Matchup</button>
     <button role="tab" aria-selected="false" data-tab="tracker">Tracker</button>
@@ -49,6 +50,15 @@
     <p id="topnote" class="note"></p>
     <ol id="toplist" class="games"></ol>
     <p id="topempty" class="empty" hidden>No games match that filter yet.</p>
+  </section>
+
+  <section id="shop" class="panel" hidden>
+    <p class="note">No model here. The "true" line is the consensus of every sportsbook; a play shows up only when one book is quoting a better <b>number</b> or <b>price</b> than the rest (spreads and totals only, never moneylines, never worse than -115). The test of a shop bet is <b>closing line value</b>: did the market move toward the number you took?</p>
+    <div id="sstats" class="stats"></div>
+    <h3>Best shops right now</h3>
+    <div id="slist"></div>
+    <h3>Day by day</h3>
+    <div id="sdays"></div>
   </section>
 
   <section id="rankings" class="panel" hidden>

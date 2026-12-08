@@ -123,7 +123,7 @@ def parse_event(ev: dict, ix: dict):
     return {"home": h, "away": a, "start": ev["commence_time"], "spread": sp_h, "total": tot, "ml_h": ml_h, "ml_a": ml_a}
 
 
-def evaluate(g: dict, ln: dict, sigma: float, tsigma: float, w: float = MODEL_WEIGHT, total_bias: float = 0.0, ml_sigma: float = None) -> dict:
+def evaluate(g: dict, ln: dict, sigma: float, tsigma: float, w: float = MODEL_WEIGHT, total_bias: float = 0.0, ml_sigma: float = None, return_all: bool = False):
     """g: a prediction row (home, away, pred_margin, pred_total); ln: parsed odds for the same game."""
     mk_margin = _med([-pt for _, pt, _, _ in ln["spread"]])       # home margin implied by the market
     mk_total = _med([pt for _, pt, _, _ in ln["total"]])
@@ -189,10 +189,44 @@ def evaluate(g: dict, ln: dict, sigma: float, tsigma: float, w: float = MODEL_WE
             t = max(pool, key=lambda c: c["ev"])
             view[mk] = {k: t[k] for k in ("side", "label", "book", "price", "line", "ev")}
             view[mk]["play"] = playable(t)
+    if return_all:
+        return {"view": view, "market_margin": None if mk_margin is None else round(mk_margin, 1),
+                "market_total": None if mk_total is None else round(mk_total, 1)}, list(best.values())
     return {"view": view, "market_margin": None if mk_margin is None else round(mk_margin, 1),
             "market_total": None if mk_total is None else round(mk_total, 1),
             "adj_margin": round(m_adj, 2), "adj_total": round(t_adj, 1), "books": len({c["book"] for c in cands}),
             "bets": per_market, "best": per_market[0] if per_market else None}
+
+
+SHOP_MIN_BOOKS = 3      # line shop: need at least this many books quoting the game before a "consensus" means anything
+SHOP_MIN_EV = 0.015     # line shop: smallest edge worth showing
+SHOP_MAX_EV = 0.08      # line shop: bigger than this is almost always a stale or mistaken quote
+
+
+def shop_view(g: dict, ln: dict, model: dict):
+    """Line shopping with NO model opinion: the true line is the market consensus (w = 0), so the only edges left are
+    books quoting a better number or price than the rest.  Returns the best such bet per market (spread, total)."""
+    books = {b for b, *_ in ln["spread"]} | {b for b, *_ in ln["total"]}
+    if len(books) < SHOP_MIN_BOOKS:
+        return None
+    r, cands = evaluate(g, ln, model["sigma"], model["total_sigma"], w=0.0, total_bias=0.0, return_all=True)
+    out = []
+    for mk in ("spread", "total"):
+        pool = [c for c in cands if c["market"] == mk and c["price"] >= MAX_JUICE and SHOP_MIN_EV <= c["ev"] <= SHOP_MAX_EV]
+        if not pool:
+            continue
+        c = max(pool, key=lambda x: x["ev"])
+        if mk == "spread":
+            rows = [(b, pt, ph) for b, pt, ph, pa in ln["spread"]] if c["side"] == "home" else [(b, -pt, pa) for b, pt, ph, pa in ln["spread"]]
+            cons = r["market_margin"]
+            rows.sort(key=lambda t: (-t[1], -dec(t[2])))                        # a bigger number is better for the side we are on
+        else:
+            rows = [(b, pt, po if c["side"] == "over" else pu) for b, pt, po, pu in ln["total"]]
+            cons = r["market_total"]
+            rows.sort(key=lambda t: ((t[1] if c["side"] == "over" else -t[1]), -dec(t[2])))
+        out.append({**{k: c[k] for k in ("market", "side", "label", "line", "price", "book", "p", "ev")},
+                    "consensus": cons, "cons_line": (-cons if c["side"] == "home" else cons) if mk == "spread" else cons, "n_books": len(books), "ladder": [{"book": b, "line": pt, "price": int(pr)} for b, pt, pr in rows[:8]]})
+    return out or None
 
 
 def attach_lines(games_out: list, events: list, idmap: dict, model: dict, status: dict) -> list:
@@ -229,6 +263,7 @@ def attach_lines(games_out: list, events: list, idmap: dict, model: dict, status
     for g, ln in matched:
         g["market"] = evaluate(g, ln, model["sigma"], model["total_sigma"], total_bias=bias)
         g["market"]["total_bias"] = round(bias, 1)
+        g["shop"] = shop_view(g, ln, model)
         status["lines_matched"] += 1
     return games_out
 
