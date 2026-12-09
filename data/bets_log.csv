@@ -807,3 +807,5 @@ game_id,made_at,market,label,side,line,price,book,p,ev,result,units
 401921161,2026-12-09T02:54Z,spread,North Carolina A&T +5.5,home,5.5,-106,LowVig.ag,0.5366,0.0428,,
 401920872,2026-12-09T02:54Z,spread,New Haven -3,home,-3.0,-106,LowVig.ag,0.5355,0.0406,,
 401927384,2026-12-09T02:54Z,total,Under 162,under,162.0,-103,LowVig.ag,0.5285,0.0417,,
+401925090,2026-12-09T06:38Z,total,Under 149.5,under,149.5,-110,FanDuel,0.5546,0.0587,,
+401909530,2026-12-09T06:38Z,total,Under 138.5,under,138.5,-108,LowVig.ag,0.5672,0.0924,,
