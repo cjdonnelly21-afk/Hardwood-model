@@ -809,3 +809,6 @@ game_id,made_at,market,label,side,line,price,book,p,ev,result,units
 401927384,2026-12-09T02:54Z,total,Under 162,under,162.0,-103,LowVig.ag,0.5285,0.0417,,
 401925090,2026-12-09T06:38Z,total,Under 149.5,under,149.5,-110,FanDuel,0.5546,0.0587,,
 401909530,2026-12-09T06:38Z,total,Under 138.5,under,138.5,-108,LowVig.ag,0.5672,0.0924,,
+401921886,2026-12-09T17:30Z,spread,Michigan St. -3.5,away,-3.5,-101,LowVig.ag,0.5272,0.0492,,
+401924269,2026-12-09T17:30Z,total,Over 142.5,over,142.5,-103,LowVig.ag,0.5239,0.0325,,
+401909778,2026-12-09T17:30Z,total,Over 135,over,135.0,100,LowVig.ag,0.52,0.04,,
