@@ -5,3 +5,5 @@ game_id,made_at,market,label,side,line,price,book,p,ev,result,units,cons,close,n
 401911351,2026-12-08T17:57Z,total,Under 146,under,146.0,-101,LowVig.ag,0.5117,0.0183,,,145.5,145.0,7
 401911283,2026-12-09T00:02Z,spread,Delaware St. -1,home,-1.0,-103,LowVig.ag,0.5177,0.0203,,,1.5,1.5,7
 401921887,2026-12-09T00:02Z,spread,Rutgers +4.5,home,4.5,104,LowVig.ag,0.5,0.02,,,-4.5,-4.5,5
+401909519,2026-12-09T02:54Z,total,Under 148.5,under,148.5,-105,FanDuel,0.5234,0.0219,,,147.5,147.5,8
+401921886,2026-12-09T02:54Z,total,Under 146.5,under,146.5,-105,FanDuel,0.5234,0.0219,,,145.5,145.5,7

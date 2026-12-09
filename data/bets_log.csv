@@ -803,3 +803,7 @@ game_id,made_at,market,label,side,line,price,book,p,ev,result,units
 401911047,2026-12-09T00:02Z,spread,Central Michigan +4,home,4.0,-106,LowVig.ag,0.5383,0.0461,,
 401921688,2026-12-09T00:02Z,total,Over 133,over,133.0,100,LowVig.ag,0.5489,0.0979,,
 401921743,2026-12-09T00:02Z,spread,Utah St. +5.5,away,5.5,-111,DraftKings,0.5529,0.0509,,
+401923326,2026-12-09T02:54Z,total,Over 150,over,150.0,-108,LowVig.ag,0.5429,0.0455,,
+401921161,2026-12-09T02:54Z,spread,North Carolina A&T +5.5,home,5.5,-106,LowVig.ag,0.5366,0.0428,,
+401920872,2026-12-09T02:54Z,spread,New Haven -3,home,-3.0,-106,LowVig.ag,0.5355,0.0406,,
+401927384,2026-12-09T02:54Z,total,Under 162,under,162.0,-103,LowVig.ag,0.5285,0.0417,,
