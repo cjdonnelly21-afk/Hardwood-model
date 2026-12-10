@@ -816,3 +816,4 @@ game_id,made_at,market,label,side,line,price,book,p,ev,result,units
 401918459,2026-12-10T04:04Z,spread,Delaware +1.5,home,1.5,104,BetRivers,0.5143,0.0492,,
 401911206,2026-12-10T04:04Z,total,Under 138,under,138.0,100,LowVig.ag,0.5272,0.0544,,
 401911341,2026-12-10T04:04Z,total,Under 165.5,under,165.5,-110,FanDuel,0.5697,0.0876,,
+401917565,2026-12-10T07:06Z,spread,Portland +0,home,0.0,-106,LowVig.ag,0.5312,0.0324,,
