@@ -14,3 +14,4 @@ game_id,made_at,market,label,side,line,price,book,p,ev,result,units,cons,close,n
 401909712,2026-12-09T06:38Z,spread,West Virginia -1.5,away,-1.5,-110,Bovada,0.5354,0.0221,,,-2.5,-2.5,8
 401920872,2026-12-09T06:38Z,spread,New Haven -3.5,home,-3.5,104,BetRivers,0.5,0.02,,,3.5,1.5,7
 401921743,2026-12-09T17:30Z,spread,BYU -5,home,-5.0,-104,LowVig.ag,0.5177,0.0155,,,5.5,5.5,8
+401917565,2026-12-10T04:04Z,spread,Portland +0,home,0.0,-106,LowVig.ag,0.5266,0.0233,,,0.8,0.8,6

@@ -812,3 +812,7 @@ game_id,made_at,market,label,side,line,price,book,p,ev,result,units
 401921886,2026-12-09T17:30Z,spread,Michigan St. -3.5,away,-3.5,-101,LowVig.ag,0.5272,0.0492,,
 401924269,2026-12-09T17:30Z,total,Over 142.5,over,142.5,-103,LowVig.ag,0.5239,0.0325,,
 401909778,2026-12-09T17:30Z,total,Over 135,over,135.0,100,LowVig.ag,0.52,0.04,,
+401917565,2026-12-10T04:04Z,total,Under 161,under,161.0,-103,LowVig.ag,0.5556,0.0949,,
+401918459,2026-12-10T04:04Z,spread,Delaware +1.5,home,1.5,104,BetRivers,0.5143,0.0492,,
+401911206,2026-12-10T04:04Z,total,Under 138,under,138.0,100,LowVig.ag,0.5272,0.0544,,
+401911341,2026-12-10T04:04Z,total,Under 165.5,under,165.5,-110,FanDuel,0.5697,0.0876,,
