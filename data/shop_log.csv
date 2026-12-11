@@ -15,7 +15,7 @@ game_id,made_at,market,label,side,line,price,book,p,ev,result,units,cons,close,n
 401920872,2026-12-09T06:38Z,spread,New Haven -3.5,home,-3.5,104,BetRivers,0.5,0.02,,,3.5,1.5,7
 401921743,2026-12-09T17:30Z,spread,BYU -5,home,-5.0,-104,LowVig.ag,0.5177,0.0155,,,5.5,5.5,8
 401917565,2026-12-10T04:04Z,spread,Portland +0,home,0.0,-106,LowVig.ag,0.5266,0.0233,,,0.8,-1.5,6
-401924923,2026-12-11T06:33Z,spread,Colorado St. +0,home,0.0,-106,LowVig.ag,0.553,0.0747,,,1.5,1.5,7
+401924923,2026-12-11T06:33Z,spread,Colorado St. +0,home,0.0,-106,LowVig.ag,0.553,0.0747,,,1.5,1.0,7
 401909803,2026-12-11T06:33Z,spread,Kansas St. +7.5,home,7.5,-110,Bovada,0.5354,0.0221,,,-6.5,-6.5,8
-401925928,2026-12-11T06:33Z,spread,Northern Kentucky -9.5,home,-9.5,107,BetRivers,0.4911,0.0167,,,9.2,9.2,6
+401925928,2026-12-11T06:33Z,spread,Northern Kentucky -9.5,home,-9.5,107,BetRivers,0.4911,0.0167,,,9.2,8.5,6
 401909792,2026-12-11T06:33Z,spread,Kansas -1.5,away,-1.5,104,BetRivers,0.5,0.02,,,-1.5,-1.5,3
