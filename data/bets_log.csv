@@ -835,3 +835,5 @@ game_id,made_at,market,label,side,line,price,book,p,ev,result,units
 401911191,2026-12-11T21:58Z,spread,South Florida +4,away,4.0,-105,BetOnline.ag,0.5542,0.0821,,
 401909792,2026-12-11T21:58Z,spread,Kansas +3,away,3.0,-106,LowVig.ag,0.5527,0.0741,,
 401917570,2026-12-11T21:58Z,spread,Santa Clara +4,away,4.0,-101,LowVig.ag,0.5397,0.074,,
+401920241,2026-12-12T06:30Z,spread,New Hampshire +1,home,1.0,-101,LowVig.ag,0.5456,0.0858,,
+401909746,2026-12-12T06:30Z,total,Under 174.5,under,174.5,-105,FanDuel,0.5587,0.0908,,
