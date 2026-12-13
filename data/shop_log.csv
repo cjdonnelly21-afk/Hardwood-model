@@ -28,3 +28,5 @@ game_id,made_at,market,label,side,line,price,book,p,ev,result,units,cons,close,n
 401911398,2026-12-12T06:30Z,spread,Gardner Webb +8.5,home,8.5,-109,BetRivers,0.5354,0.0266,,,-7.5,-7.5,4
 401916321,2026-12-12T06:30Z,spread,Notre Dame +1,home,1.0,-110,Bovada,0.5354,0.0221,,,-0.0,0.5,7
 401924915,2026-12-12T06:30Z,spread,UNLV -4.5,home,-4.5,-110,BetRivers,0.5354,0.0221,,,5.5,5.2,7
+401917571,2026-12-13T05:11Z,total,Under 146.5,under,146.5,-110,BetRivers,0.5467,0.0437,,,144.5,144.5,7
+401909779,2026-12-13T05:11Z,total,Under 137.5,under,137.5,-110,FanDuel,0.5351,0.0215,,,136.0,136.0,7
