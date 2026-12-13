@@ -850,3 +850,6 @@ game_id,made_at,market,label,side,line,price,book,p,ev,result,units
 401921136,2026-12-13T07:04Z,total,Under 145.5,under,145.5,-108,LowVig.ag,0.5426,0.045,,
 401920712,2026-12-13T09:35Z,spread,Eastern Kentucky +1.5,home,1.5,-115,BetMGM,0.5692,0.0642,,
 401929360,2026-12-13T09:35Z,total,Under 156.5,under,156.5,-103,LowVig.ag,0.5227,0.0302,,
+401922214,2026-12-13T16:43Z,total,Under 155.5,under,155.5,-110,FanDuel,0.5453,0.041,,
+401920386,2026-12-13T16:43Z,total,Over 142,over,142.0,-113,LowVig.ag,0.5525,0.0415,,
+401926832,2026-12-13T16:43Z,spread,Monmouth -0,away,-0.0,-106,LowVig.ag,0.5328,0.0354,,
