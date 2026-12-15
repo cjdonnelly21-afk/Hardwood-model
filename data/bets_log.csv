@@ -867,3 +867,6 @@ game_id,made_at,market,label,side,line,price,book,p,ev,result,units
 401924885,2026-12-15T15:59Z,spread,Monmouth +7,home,7.0,-103,LowVig.ag,0.5394,0.0632,,
 401912713,2026-12-15T15:59Z,total,Over 149.5,over,149.5,-108,LowVig.ag,0.5384,0.0369,,
 401911192,2026-12-15T15:59Z,total,Over 139.5,over,139.5,-110,FanDuel,0.5511,0.052,,
+401920418,2026-12-15T18:09Z,total,Under 145.5,under,145.5,-106,BetRivers,0.5356,0.0409,,
+401917575,2026-12-15T18:09Z,spread,Pacific +2,away,2.0,-103,LowVig.ag,0.5276,0.0398,,
+401909734,2026-12-15T18:09Z,total,Over 147,over,147.0,-103,LowVig.ag,0.5249,0.0345,,
