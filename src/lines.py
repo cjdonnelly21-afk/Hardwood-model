@@ -38,7 +38,7 @@ MAX_ML_DECIMAL = 4.0    # no moneyline longshots beyond +300: normal-curve tails
 MIN_EV = 0.03           # only bets above this are called plays (first week: edges under 3% lost money, 54-40 for -5.3u)
 MAX_EV = 0.10           # edges bigger than this are treated as model error, not value (first week: 9-16 for -7.6u)
 MAX_FAV_ML = -250       # no moneylines on heavy chalk: one loss wipes out several wins (first week: -15% ROI)
-MAX_JUICE = -115        # no spread/total prices worse than this
+MAX_JUICE = -110        # no spread/total prices worse than this (graded bets at -112 or worse: 104 bets, -13.9u, -13% ROI)
 MAX_SPREAD = 10.0       # no spread bets on lines bigger than this (Nov 3-12: spreads of 15+ went 14-33 for -18u; 10 or less was 55%)
 MAX_DAILY = 8           # at most this many "Take" plays per day, best EV first; the rest show as passes
 ALLOW_ML = False        # moneylines lost money both weeks (-8% to -15% ROI)
@@ -276,25 +276,29 @@ def mark_takes(games_out: list, cap: int = MAX_DAILY):
     if BETS_LOG.exists():
         lg = pd.read_csv(BETS_LOG, dtype={"game_id": str})
         logged = set(zip(lg["game_id"], lg["market"]))
-    now = pd.Timestamp.now(tz="UTC")
     days, used = {}, {}
     for g in games_out:
-        m = g.get("market")
         day = pd.Timestamp(g["start"]).tz_convert("America/New_York").strftime("%Y-%m-%d")
-        if g.get("done") or pd.Timestamp(g["start"]) <= now:       # already under way: its logged bets use up slots
-            used[day] = used.get(day, 0) + sum(1 for k in logged if k[0] == str(g["game_id"]))
+        # every bet already logged on this day uses a slot, whether the game is under way or not and whether the bet still
+        # qualifies; earlier a bet logged in the morning that later fell below the EV bar stopped counting, so a day could reach 16-21 bets
+        used[day] = used.get(day, 0) + sum(1 for k in logged if k[0] == str(g["game_id"]))
+    now = pd.Timestamp.now(tz="UTC")
+    for g in games_out:
+        m = g.get("market")
+        if g.get("done") or pd.Timestamp(g["start"]) <= now or not m or m.get("stale_at"):
             continue
-        if not m or m.get("stale_at"):
-            continue
+        day = pd.Timestamp(g["start"]).tz_convert("America/New_York").strftime("%Y-%m-%d")
         for b in m["bets"]:
-            if b["ev"] >= MIN_EV:
-                days.setdefault(day, []).append((((str(g["game_id"]), b["market"]) not in logged), -b["ev"], b))
-            else:
+            if b["ev"] < MIN_EV:
                 b["take"] = False
+            elif (str(g["game_id"]), b["market"]) in logged:
+                b["take"] = True                       # already a play; its slot is counted in `used`
+            else:
+                days.setdefault(day, []).append((-b["ev"], b))
     for day, items in days.items():
-        items.sort(key=lambda t: (t[0], t[1]))            # already-logged first, then best EV
+        items.sort(key=lambda t: t[0])
         room = max(0, cap - used.get(day, 0))
-        for i, (_, _, b) in enumerate(items):
+        for i, (_, b) in enumerate(items):
             b["take"] = i < room
 
 
