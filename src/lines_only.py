@@ -13,6 +13,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from names import load_map  # noqa: E402
+import parlay  # noqa: E402
 import shop  # noqa: E402
 from lines import attach_lines, fetch_odds, log_bets, mark_takes  # noqa: E402
 
@@ -53,6 +54,7 @@ def main():
     log_bets(upcoming, now_s)
     status["lines_at"] = now_s
     shop.build(games, now_s)
+    parlay.build(games, now_s)
     (SITE / "games.json").write_text(json.dumps(games))
     (SITE / "status.json").write_text(json.dumps(status))
     print(json.dumps({k: status.get(k) for k in ("lines", "lines_matched", "lines_at", "totals_bias")}))

@@ -22,6 +22,7 @@ import requests
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_games  # noqa: E402
 from names import load_map  # noqa: E402
+import parlay  # noqa: E402
 import shop  # noqa: E402
 from lines import attach_lines, fetch_odds, grade_bets, log_bets, mark_takes, roi_summary  # noqa: E402
 from build_games import load_games  # noqa: E402
@@ -350,6 +351,7 @@ def main():
         bet_roi = roi_summary(bet_log)
         try:                                           # grade the line-shop log with the same finished games; the live list stays as the cloud job left it
             shop.build(games_out, now_s, finals={str(f["game_id"]): (f["home"], f["away"], f["hpts"], f["apts"]) for f in finished}, refresh=False)
+            parlay.build(games_out, now_s, finals={str(f["game_id"]): (f["home"], f["away"], f["hpts"], f["apts"]) for f in finished}, refresh=False)
         except Exception as ex:
             status["warnings"].append(f"Line shop grading skipped: {type(ex).__name__}")
     except Exception as ex:

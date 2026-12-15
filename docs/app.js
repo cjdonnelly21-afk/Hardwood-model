@@ -228,6 +228,13 @@ function renderTracker() {
       `<tr><td>${esc(q.label)}</td><td>${esc(q.market)}</td><td class="num">${price(q.price)}</td><td class="num">${pct(q.ev)}</td><td>${q.result === "W" ? "✅ Win" : q.result === "L" ? "❌ Loss" : q.result === "P" ? "Push" : "Pending"}</td><td class="num">${q.units == null ? "–" : sg(q.units)}</td></tr>`).join("")}</tbody></table></div></details>`).join("");
 }
 
+function renderParlay() {
+  const d = S.parlay || {}, sm = d.summary || {}, t = d.tickets || [], sg = x => (x > 0 ? "+" : "") + x.toFixed(2);
+  $("#pstats").innerHTML = [[sm.n ? `${sm.w}-${sm.n - sm.w}` : "–", "tickets won - lost"], [sm.n ? sg(sm.units) + "u" : "–", `profit (${sm.stake || 0.5}u per ticket)`], [String(sm.pending || 0), "pending"]].map(([x, y]) => `<div><b>${x}</b><span>${y}</span></div>`).join("");
+  $("#ptix").innerHTML = t.length ? t.map(k => `<details class="tday" ${k.result == null ? "open" : ""}><summary><b>${k.day}</b> · ${price(k.american)} ticket · ${k.stake}u to win ${k.to_win}u · <b>${k.result === "W" ? "✅ +" + k.units.toFixed(2) + "u" : k.result === "L" ? "❌ " + k.units.toFixed(2) + "u" : k.result === "P" ? "Push" : "Pending"}</b></summary>
+    <div class="tablewrap"><table><tbody>${k.legs.map(l => `<tr><td>${esc(l.label)}</td><td>${esc(l.game)}</td><td class="num">${price(l.price)}</td><td>${l.result === "W" ? "✅" : l.result === "L" ? "❌" : l.result === "P" ? "Push" : ""}</td></tr>`).join("")}</tbody></table></div></details>`).join("") : '<p class="empty">No parlay yet. One is built each day the slate has 3 qualifying plays.</p>';
+}
+
 function renderShop() {
   const d = S.shop || {}, sm = d.summary || {}, sg = x => (x > 0 ? "+" : "") + x.toFixed(2);
   const rec = sm.n ? `${sm.w}-${sm.l}${sm.n - sm.w - sm.l ? "-" + (sm.n - sm.w - sm.l) : ""}` : "–";
@@ -271,6 +278,7 @@ async function load() {
   try {
     const [teams, games, model, acc, status] = await Promise.all(["teams.json", "games.json", "model.json", "accuracy.json", "status.json"].map(get));
     try { S.shop = await get("shop.json"); } catch (e) { S.shop = {}; }
+    try { S.parlay = await get("parlay.json"); } catch (e) { S.parlay = {}; }
     S.teams = teams.teams; S.meta = teams; S.games = games; S.model = model; S.acc = acc; S.status = status;
     S.byName = Object.fromEntries(S.teams.map(t => [t.team, t]));
   } catch (e) {
@@ -289,7 +297,7 @@ async function load() {
   const confs = [...new Set(S.teams.map(t => t.conf))].sort();
   $("#rconf").innerHTML = `<option value="">All</option>` + confs.map(c => `<option>${esc(c)}</option>`).join("");
   $("#tlist").innerHTML = S.teams.map(t => `<option value="${esc(t.team)}">`).join("");
-  renderDays(); renderGames(); renderRankings(); renderModel(); renderTracker(); renderTop(); renderShop();
+  renderDays(); renderGames(); renderRankings(); renderModel(); renderTracker(); renderTop(); renderShop(); renderParlay();
   if (hasLines) evKey($("#evkey"), S.games.filter(g => !g.done), { min: "5% EV", why: "College lines for small schools are soft and the model has no injury data, so edges under 5% are mostly noise, while 10%+ usually means the gap needs checking." });
 }
 
