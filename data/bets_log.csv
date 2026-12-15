@@ -861,3 +861,6 @@ game_id,made_at,market,label,side,line,price,book,p,ev,result,units
 401911258,2026-12-15T10:45Z,total,Under 159.5,under,159.5,-108,LowVig.ag,0.5468,0.053,,
 401921744,2026-12-15T10:45Z,total,Under 170.5,under,170.5,-106,DraftKings,0.5422,0.0537,,
 401918080,2026-12-15T10:45Z,spread,South Carolina -3,home,-3.0,-110,MyBookie.ag,0.5473,0.0449,,
+401924885,2026-12-15T13:29Z,total,Under 167.5,under,167.5,-105,FanDuel,0.5588,0.091,,
+401920909,2026-12-15T13:29Z,total,Over 135,over,135.0,-108,LowVig.ag,0.5366,0.0334,,
+401917943,2026-12-15T13:29Z,total,Over 143,over,143.0,-103,LowVig.ag,0.5272,0.039,,
