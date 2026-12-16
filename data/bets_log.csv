@@ -878,3 +878,6 @@ game_id,made_at,market,label,side,line,price,book,p,ev,result,units
 401906766,2026-12-16T06:29Z,spread,South Florida +7.5,home,7.5,-106,LowVig.ag,0.5397,0.0489,,
 401911949,2026-12-16T06:29Z,total,Over 134.5,over,134.5,-110,FanDuel,0.5514,0.0527,,
 401911950,2026-12-16T06:29Z,spread,Troy +1.5,home,1.5,115,BetRivers,0.4947,0.0637,,
+401920813,2026-12-16T21:40Z,total,Under 162.5,under,162.5,-106,DraftKings,0.5449,0.059,,
+401925634,2026-12-16T21:40Z,total,Over 135.5,over,135.5,-108,LowVig.ag,0.5409,0.0418,,
+401920730,2026-12-16T21:40Z,total,Over 141,over,141.0,-103,LowVig.ag,0.5284,0.0414,,
