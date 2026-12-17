@@ -881,3 +881,5 @@ game_id,made_at,market,label,side,line,price,book,p,ev,result,units
 401920813,2026-12-16T21:40Z,total,Under 162.5,under,162.5,-106,DraftKings,0.5449,0.059,,
 401925634,2026-12-16T21:40Z,total,Over 135.5,over,135.5,-108,LowVig.ag,0.5409,0.0418,,
 401920730,2026-12-16T21:40Z,total,Over 141,over,141.0,-103,LowVig.ag,0.5284,0.0414,,
+401928809,2026-12-17T02:15Z,spread,North Dakota +1,home,1.0,-110,MyBookie.ag,0.554,0.0577,,
+401921163,2026-12-17T02:15Z,spread,North Carolina A&T +5.5,away,5.5,106,BetRivers,0.5033,0.0368,,
