@@ -905,3 +905,5 @@ game_id,made_at,market,label,side,line,price,book,p,ev,result,units
 401929397,2026-12-19T20:30Z,spread,Nebraska Omaha +9.5,away,9.5,-101,LowVig.ag,0.5336,0.0619,,
 401917582,2026-12-19T20:30Z,total,Over 141.5,over,141.5,-108,LowVig.ag,0.5377,0.0356,,
 401913533,2026-12-19T20:30Z,total,Under 169.5,under,169.5,-103,LowVig.ag,0.5295,0.0436,,
+401920779,2026-12-20T00:48Z,total,Under 164.5,under,164.5,-108,LowVig.ag,0.562,0.0823,,
+401920910,2026-12-20T00:48Z,spread,Delaware -2,away,-2.0,102,LowVig.ag,0.5353,0.0812,,

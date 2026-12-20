@@ -79,3 +79,5 @@ game_id,made_at,market,label,side,line,price,book,p,ev,result,units,cons,close,n
 401920081,2026-12-19T01:11Z,spread,Towson +7,away,7.0,-101,LowVig.ag,0.5177,0.0303,,,6.5,5.5,8
 401909768,2026-12-19T01:11Z,spread,Colorado +7,away,7.0,-101,LowVig.ag,0.5177,0.0303,,,6.5,6.5,8
 401911193,2026-12-19T01:11Z,spread,Liberty +0,home,0.0,-106,LowVig.ag,0.5265,0.0233,,,0.8,1.0,8
+401920243,2026-12-20T00:48Z,total,Under 155.5,under,155.5,-110,FanDuel,0.5467,0.0437,,,153.5,153.5,8
+401925920,2026-12-20T00:48Z,total,Over 154.5,over,154.5,-110,FanDuel,0.5409,0.0326,,,156.2,156.2,8
