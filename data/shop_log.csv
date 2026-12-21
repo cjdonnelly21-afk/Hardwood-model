@@ -83,4 +83,8 @@ game_id,made_at,market,label,side,line,price,book,p,ev,result,units,cons,close,n
 401925920,2026-12-20T00:48Z,total,Over 154.5,over,154.5,-110,FanDuel,0.5409,0.0326,,,156.2,155.5,8
 401920243,2026-12-20T16:58Z,spread,Sacred Heart +4,away,4.0,-110,MyBookie.ag,0.5354,0.022,,,3.0,3.0,9
 401906767,2026-12-20T20:43Z,spread,Alabama -1.5,away,-1.5,-110,FanDuel,0.5354,0.022,,,-2.5,-2.5,4
-401922518,2026-12-20T20:43Z,spread,Northern Iowa -6,home,-6.0,104,LowVig.ag,0.5,0.02,,,6.0,6.0,3
+401922518,2026-12-20T20:43Z,spread,Northern Iowa -6,home,-6.0,104,LowVig.ag,0.5,0.02,,,6.0,4.8,3
+401928628,2026-12-21T01:09Z,spread,Illinois Chicago -7.5,away,-7.5,-105,BetRivers,0.5354,0.0452,,,-8.5,-8.5,7
+401921829,2026-12-21T01:09Z,total,Over 154.5,over,154.5,-110,FanDuel,0.5467,0.0437,,,156.5,156.5,7
+401920823,2026-12-21T01:09Z,total,Under 135.5,under,135.5,-110,DraftKings,0.5467,0.0437,,,133.5,133.5,3
+401917583,2026-12-21T01:09Z,spread,Santa Clara +4.5,away,4.5,-110,FanDuel,0.5354,0.022,,,3.5,3.5,6
