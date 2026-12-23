@@ -915,14 +915,14 @@ game_id,made_at,market,label,side,line,price,book,p,ev,result,units
 401906767,2026-12-20T20:43Z,total,Over 155.5,over,155.5,-103,LowVig.ag,0.5288,0.0422,L,-1.0
 401929194,2026-12-20T20:43Z,total,Under 168,under,168.0,-103,LowVig.ag,0.5323,0.0492,W,0.970873786407767
 401913103,2026-12-20T20:43Z,total,Under 151.5,under,151.5,100,LowVig.ag,0.5353,0.0707,W,1.0
-401920575,2026-12-21T21:39Z,spread,Villanova -1.5,home,-1.5,-110,FanDuel,0.5449,0.0403,,
-401922519,2026-12-21T21:39Z,spread,Southern Illinois +4,away,4.0,-101,LowVig.ag,0.5229,0.0407,,
-401921751,2026-12-21T21:39Z,total,Under 133,under,133.0,102,LowVig.ag,0.5124,0.0351,,
-401911830,2026-12-21T21:39Z,spread,Furman +2,away,2.0,-106,LowVig.ag,0.5343,0.0384,,
-401911831,2026-12-21T21:39Z,total,Under 178.5,under,178.5,100,LowVig.ag,0.5478,0.0956,,
-401920574,2026-12-21T21:39Z,spread,Creighton +4.5,away,4.5,-110,FanDuel,0.5652,0.0789,,
-401917585,2026-12-21T21:39Z,total,Under 143.5,under,143.5,102,LowVig.ag,0.5142,0.0387,,
-401917586,2026-12-21T21:39Z,spread,Pacific -2.5,away,-2.5,112,LowVig.ag,0.5047,0.0699,,
+401920575,2026-12-21T21:39Z,spread,Villanova -1.5,home,-1.5,-110,FanDuel,0.5449,0.0403,W,0.9090909090909092
+401922519,2026-12-21T21:39Z,spread,Southern Illinois +4,away,4.0,-101,LowVig.ag,0.5229,0.0407,L,-1.0
+401921751,2026-12-21T21:39Z,total,Under 133,under,133.0,102,LowVig.ag,0.5124,0.0351,W,1.02
+401911830,2026-12-21T21:39Z,spread,Furman +2,away,2.0,-106,LowVig.ag,0.5343,0.0384,P,0.0
+401911831,2026-12-21T21:39Z,total,Under 178.5,under,178.5,100,LowVig.ag,0.5478,0.0956,L,-1.0
+401920574,2026-12-21T21:39Z,spread,Creighton +4.5,away,4.5,-110,FanDuel,0.5652,0.0789,L,-1.0
+401917585,2026-12-21T21:39Z,total,Under 143.5,under,143.5,102,LowVig.ag,0.5142,0.0387,L,-1.0
+401917586,2026-12-21T21:39Z,spread,Pacific -2.5,away,-2.5,112,LowVig.ag,0.5047,0.0699,W,1.12
 401920874,2026-12-22T22:25Z,spread,Wagner -2,home,-2.0,-101,LowVig.ag,0.5269,0.0487,,
 401929173,2026-12-23T02:09Z,spread,Boise St. +3,home,3.0,-101,LowVig.ag,0.5306,0.0559,,
 401920577,2026-12-23T02:09Z,spread,Seton Hall +8.5,home,8.5,-106,LowVig.ag,0.5418,0.053,,
