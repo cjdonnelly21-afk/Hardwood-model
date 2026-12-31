@@ -952,3 +952,6 @@ game_id,made_at,market,label,side,line,price,book,p,ev,result,units
 401927753,2026-12-30T23:25Z,total,Under 146,under,146.0,-103,LowVig.ag,0.5313,0.0471,,
 401927753,2026-12-30T23:25Z,spread,Wichita St. -9.5,home,-9.5,-101,LowVig.ag,0.5247,0.0443,,
 401924727,2026-12-30T23:25Z,total,Under 167.5,under,167.5,102,LowVig.ag,0.5346,0.0799,,
+401920284,2026-12-31T20:30Z,total,Under 132.5,under,132.5,-105,FanDuel,0.5395,0.0532,,
+401922527,2026-12-31T20:30Z,spread,Belmont +1,home,1.0,-101,LowVig.ag,0.5309,0.0566,,
+401924768,2026-12-31T20:30Z,spread,Rider +9.5,home,9.5,-101,LowVig.ag,0.5229,0.0406,,

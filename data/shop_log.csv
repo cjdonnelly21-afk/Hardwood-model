@@ -119,7 +119,8 @@ game_id,made_at,market,label,side,line,price,book,p,ev,result,units,cons,close,n
 401920579,2026-12-29T20:44Z,total,Under 157.5,under,157.5,-110,FanDuel,0.5351,0.0215,,,156.0,158.5,3
 401921248,2026-12-30T02:37Z,total,Over 133.5,over,133.5,-110,FanDuel,0.5467,0.0437,,,135.5,135.5,6
 401927338,2026-12-30T02:37Z,total,Over 142.5,over,142.5,-110,BetRivers,0.5467,0.0437,,,144.5,145.5,7
-401905604,2026-12-30T23:25Z,spread,Jacksonville St. -1,home,-1.0,102,LowVig.ag,0.5177,0.0457,,,1.5,1.2,5
+401905604,2026-12-30T23:25Z,spread,Jacksonville St. -1,home,-1.0,102,LowVig.ag,0.5177,0.0457,,,1.5,1.5,5
 401905214,2026-12-31T02:29Z,spread,North Carolina A&T +6.5,away,6.5,112,BetRivers,0.4823,0.0225,,,7.0,7.0,7
 401905212,2026-12-31T02:29Z,spread,Monmouth +8.5,away,8.5,-110,FanDuel,0.5353,0.022,,,7.5,7.5,7
 401927753,2026-12-31T02:29Z,spread,Wichita St. -8.5,home,-8.5,-110,BetRivers,0.5353,0.022,,,9.5,9.5,7
+401922259,2026-12-31T20:30Z,spread,Eastern Kentucky +1,away,1.0,-110,Bovada,0.5353,0.022,,,-0.0,-0.0,7
