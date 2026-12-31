@@ -955,3 +955,5 @@ game_id,made_at,market,label,side,line,price,book,p,ev,result,units
 401920284,2026-12-31T20:30Z,total,Under 132.5,under,132.5,-105,FanDuel,0.5395,0.0532,,
 401922527,2026-12-31T20:30Z,spread,Belmont +1,home,1.0,-101,LowVig.ag,0.5309,0.0566,,
 401924768,2026-12-31T20:30Z,spread,Rider +9.5,home,9.5,-101,LowVig.ag,0.5229,0.0406,,
+401924865,2026-12-31T22:50Z,spread,Quinnipiac -3.5,home,-3.5,-110,FanDuel,0.5493,0.0487,,
+401921197,2026-12-31T22:50Z,total,Under 162.5,under,162.5,-108,LowVig.ag,0.5495,0.0584,,

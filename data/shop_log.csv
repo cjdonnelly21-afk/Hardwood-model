@@ -124,3 +124,4 @@ game_id,made_at,market,label,side,line,price,book,p,ev,result,units,cons,close,n
 401905212,2026-12-31T02:29Z,spread,Monmouth +8.5,away,8.5,-110,FanDuel,0.5353,0.022,,,7.5,7.5,7
 401927753,2026-12-31T02:29Z,spread,Wichita St. -8.5,home,-8.5,-110,BetRivers,0.5353,0.022,,,9.5,9.5,7
 401922259,2026-12-31T20:30Z,spread,Eastern Kentucky +1,away,1.0,-110,Bovada,0.5353,0.022,,,-0.0,-0.0,7
+401924865,2026-12-31T22:50Z,spread,Quinnipiac -3.5,home,-3.5,-110,FanDuel,0.5353,0.022,,,4.5,4.5,5
