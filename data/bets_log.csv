@@ -957,3 +957,6 @@ game_id,made_at,market,label,side,line,price,book,p,ev,result,units
 401924768,2026-12-31T20:30Z,spread,Rider +9.5,home,9.5,-101,LowVig.ag,0.5229,0.0406,,
 401924865,2026-12-31T22:50Z,spread,Quinnipiac -3.5,home,-3.5,-110,FanDuel,0.5493,0.0487,,
 401921197,2026-12-31T22:50Z,total,Under 162.5,under,162.5,-108,LowVig.ag,0.5495,0.0584,,
+401924032,2027-01-01T02:38Z,spread,Winthrop -5.5,home,-5.5,-106,LowVig.ag,0.5425,0.0543,,
+401924033,2027-01-01T02:38Z,total,Over 139.5,over,139.5,-103,LowVig.ag,0.5274,0.0394,,
+401924031,2027-01-01T02:38Z,total,Under 165,under,165.0,-103,LowVig.ag,0.543,0.0702,,
